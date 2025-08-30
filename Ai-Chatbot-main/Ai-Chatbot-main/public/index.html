@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ChatGPT Automation Agent</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>🤖 Agent</h2>
+        <button id="new-chat">➕ New Chat</button>
+      </div>
+      <ul id="history-list"></ul>
+      <div class="sidebar-footer">
+        <button id="clear-history">🗑 Clear</button>
+        <button id="toggle-theme">🌙 Dark</button>
+      </div>
+    </aside>
+
+    <!-- Main Chat Area -->
+    <div class="app-container">
+      <header class="header">
+        <h2>ChatGPT Automation Agent</h2>
+        <div class="menu">
+          <button id="export-chat">📤 Export</button>
+          <button id="settings">⚙ Settings</button>
+        </div>
+      </header>
+
+      <div class="chat-container" id="chat-container">
+        <div class="chat-box" id="chat-box"></div>
+        <div id="typing-indicator" class="typing hidden">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+
+      <div class="input-box">
+        <input type="text" id="user-input" placeholder="Type your message...">
+        <button onclick="sendMessage()">➤</button>
+      </div>
+    </div>
+
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
